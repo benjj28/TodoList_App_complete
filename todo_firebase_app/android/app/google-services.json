@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "575894144489",
+    "project_id": "bsit302todolist",
+    "storage_bucket": "bsit302todolist.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:575894144489:android:ab65742d369634038eb778",
+        "android_client_info": {
+          "package_name": "com.example.todo_firebase_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBdUrYitZoZsCR7Z_fDmTUDuKTSZlveWNk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
